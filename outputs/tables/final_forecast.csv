@@ -1,0 +1,2 @@
+"Superior_Method","Date_of_Data_Access","Latest_Observation","Latest_Rate_Value","Forecast_Target_Period","Forecasted_Value","Unit","MAPE","MAD","Bias_ME","MSE","Tracking_Signal"
+"4. Simple Exp. Smoothing","2026-06-02","February 2026",9,"March 2026",9,"Percentage (%)",5.965,0.602,-0.006,0.552,-2.659
